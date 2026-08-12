@@ -42,4 +42,10 @@
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=hoothin/UserScripts&type=Date)](https://star-history.com/#hoothin/UserScripts&Date)
+<a href="https://www.star-history.com/?repos=hoothin%2FUserScripts&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hoothin/UserScripts&type=date&theme=dark&legend=top-left&sealed_token=REDACTED" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=hoothin/UserScripts&type=date&legend=top-left&sealed_token=REDACTED" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=hoothin/UserScripts&type=date&legend=top-left&sealed_token=REDACTED" />
+ </picture>
+</a>
