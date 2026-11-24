@@ -2612,8 +2612,8 @@
     "insertBefore": "",
     "pageElement": "//table[@class='normal']",
     "nextLink": "//a[contains(text(), '次へ')]",
-    "url": "^https://example.com/campusweb/campussquare",
-    "exampleUrl": "https://example.com/campusweb/campussquare.do?_flowExecutionKey=REDACTED"
+    "url": "^https://example\\.com/campusweb/campussquare",
+    "exampleUrl": "https://example.com/campusweb/campussquare.do"
   },
   "created_by": "sunny",
   "resource_url": "http://wedata.net/items/85983",
