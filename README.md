@@ -42,7 +42,7 @@
 
 ## Tests
 
-ユーザースクリプトのメタデータ（`@name` / `@match` / `@grant` / `@version` / ブロックの閉じ）は `node --test test/` で検証できます（Node.js 18 以上・外部依存なし）。
+ユーザースクリプトのメタデータ（`@name` / `@match` / `@grant` / `@version` / ブロックの閉じ）は `node --test test/*.test.js` で検証できます（Node.js 18 以上・外部依存なし）。
 
 ## Star History
 
