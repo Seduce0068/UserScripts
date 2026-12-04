@@ -15,6 +15,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Replace require paths, add timestamp, and create dist file
         run: |
@@ -25,9 +27,12 @@ jobs:
             "Picviewer CE+/Picviewer CE+.user.js" > "Picviewer CE+/dist.user.js"
 
       - name: Commit and push dist.user.js
+        env:
+          ACTION_SECRET: ${{ secrets.ACTION_SECRET }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
+          git config --local credential.helper '!f() { echo "username=x-access-token"; echo "password=${ACTION_SECRET}"; }; f'
           git add "Picviewer CE+/dist.user.js"
           git commit -m "chore(Picviewer CE+): Auto-generate dist.user.js"
-          git push https://${{ secrets.ACTION_SECRET }}@github.com/${{ github.repository }}
+          git push origin "HEAD:${GITHUB_REF_NAME}"
