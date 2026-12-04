@@ -40,6 +40,10 @@
   <img src="https://contrib.rocks/image?repo=hoothin/UserScripts&max=13&columns=13" />
 </a>
 
+## Tests
+
+ユーザースクリプトのメタデータ（`@name` / `@match` / `@grant` / `@version` / ブロックの閉じ）は `node --test test/` で検証できます（Node.js 18 以上・外部依存なし）。
+
 ## Star History
 
 <a href="https://www.star-history.com/?repos=hoothin%2FUserScripts&type=date&legend=top-left">
