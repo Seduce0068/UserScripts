@@ -1541,13 +1541,6 @@ var siteInfo = [
         }
     },
     {
-        name:"coomer.party & redacted.party",
-        url:/^https:\/\/(coomer|redacted)\.party\/.*\/post\//,
-        getImage:function(a){
-            if(a) return a.href;
-        }
-    },
-    {
         name:"instagram",
         url:/^https?:\/\/[^.]+\.instagram\.com/i,
         ext: function(target) {
@@ -1606,13 +1599,6 @@ var siteInfo = [
         url: /^https:\/\/(.*\.)?(hentai\-cosplays|porn\-images\-xxx)\.com/,
         r: /\/p=[\dx]+(\/\d+\.\w+)$/i,
         s: '$1'
-    },
-    {
-        name:"beta.redacted.party",
-        url:/^https:\/\/(\w+\.)?redacted\.party\/.*\/post\//,
-        getImage:function(a){
-            if(a) return a.href;
-        }
     },
     {
         name:"imdb",

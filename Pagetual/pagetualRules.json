@@ -2825,33 +2825,6 @@
     "css": ".javascript-hide { display: inline-block !important; }.pagetual_pageBar { display: inline-flex!important;width: 100%!important; }"
 },
 {
-    "name": "redacted - Gallery Info",
-    "author": "skofkyo",
-    "example": "https://redacted.la/doujinshi/akisame-mabara-ni-natte-%E4%B8%AD%E6%96%87-2431684.html#1",
-    "url": "^https?://redacted\\.la/(cg|manga|doujinshi|gamecg)/.+\\.html#1$",
-    "pinUrl": true,
-    "css": "li[class^='simplePagerPage']{display: inline-block!important;}.simplePagerNav{display:none!important}"
-},
-{
-    "name": "redacted - 分類",
-    "author": "skofkyo",
-    "example": "https://redacted.la/?page=2",
-    "url": "^https?://redacted\\.la/",
-    "include": ".page-container",
-    "action": 1,
-    "nextLinkByUrl": [
-        "([^?]+)(\\?page=(\\d+))?$",
-        "$1?page={($3.0||1)+1}",
-        ".page-container>ul>li:last-child>a"
-    ],
-    "pageElement": ".gallery-content>*",
-    "replaceElement": ".page-container",
-    "waitElement": [
-        "",
-        ".gallery-content[style]"
-    ]
-},
-{
     "name": "E-Hentai",
     "author": "skofkyo",
     "example": "http://e-hentai.org/，https://exhentai.org/",
